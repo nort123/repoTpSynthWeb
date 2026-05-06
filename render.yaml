@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: synthweb-app
+    runtime: node
+    plan: free
+    buildCommand: "npm run build:full"
+    startCommand: "node backend/app.js"
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
